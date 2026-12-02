@@ -1,0 +1,6 @@
+---
+description: Activate for APIs, authentication, databases, backend code, security reviews and deployment
+globs: ["**/*.java", "**/*.kt", "**/*.php", "**/*.sql", "**/api/**", "**/server/**"]
+alwaysApply: false
+---
+Read relevant backend, database and application-security skills before changing server code. Validate inputs server-side, enforce resource ownership and role authorization, use safe database access, protect secrets, and test negative/unauthorized cases. Only assess systems the user owns or is authorized to test. Report actual verification only.
