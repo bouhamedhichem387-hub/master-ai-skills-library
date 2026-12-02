@@ -1,0 +1,3 @@
+# Android Studio app starter
+
+Inspect the Android Studio project, Gradle/Kotlin/AGP versions and architecture first. Design a native Kotlin app with Jetpack Compose and Material 3 unless constraints require otherwise. Define screens, navigation, state, data flow, offline/error behavior, permissions, accessibility, adaptive layouts, motion language and security. Use lifecycle-aware state, coroutines/Flow and maintainable UI/domain/data separation. Provide polished interaction details without gratuitous animation. Add tests and report actual build/test results only when executed. Follow skills/android-kotlin/SKILL.md and skills/motion-interaction-design/SKILL.md.
