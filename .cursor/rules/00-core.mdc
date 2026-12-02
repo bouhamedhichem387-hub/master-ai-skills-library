@@ -1,0 +1,5 @@
+---
+description: Shared product and engineering standards for all repository tasks
+alwaysApply: true
+---
+Read and follow `AGENTS.md`. Inspect the project before edits. Prefer focused, maintainable changes. Do not invent tests, citations, deployment status or repository facts. Protect secrets and personal data. Treat accessibility, responsive behavior, performance, security and clear documentation as core requirements. Load only the relevant skill from `skills/` for the current task.
