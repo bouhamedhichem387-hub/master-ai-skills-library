@@ -1,0 +1,3 @@
+# Secure full-stack product starter
+
+Inspect the existing repository and stack before planning. Define target users, journeys, scope, product differentiation, sitemap, design system, data model, API contracts, authentication/authorization, privacy and threat boundaries. Implement a complete vertical slice with polished responsive UI, real backend behavior, server-side validation, secure data access, tests, observability and deployment configuration. Include empty/loading/error/success states and accessible interactions. Do not trust client-side totals, roles, ownership or validation. Avoid unnecessary services and dependencies. Report changed files and actual test/build/deployment evidence honestly. Follow AGENTS.md and only the relevant specialist skills.
