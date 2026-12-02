@@ -1,0 +1,3 @@
+# Distinctive premium website starter
+
+Do not produce a generic template. Inspect the brief and existing code. Define audience, brand positioning, visual concept, content hierarchy, sitemap, page-specific sections, design tokens, typography, imagery direction, responsive behavior and meaningful motion. Build semantic, accessible, fast pages with complete loading/empty/error/success states and specific real copy. Avoid fabricated proof, repetitive stock layouts and decorative interactions that harm usability. Validate keyboard access, mobile layouts, contrast, performance and security. Follow the web-experience-design, frontend-engineering and ui-ux-design-systems skills.
