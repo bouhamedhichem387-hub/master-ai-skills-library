@@ -1,0 +1,6 @@
+---
+description: Activate for website design, frontend UI, brand identity, responsive layouts, 3D web and motion design
+globs: ["**/*.tsx", "**/*.jsx", "**/*.css", "**/*.scss", "**/*.html"]
+alwaysApply: false
+---
+For web UI tasks, read relevant skills: web-experience-design, ui-ux-design-systems, frontend-engineering, brand-identity-art-direction and, when relevant, threejs-webgl-3d, framer-motion or gsap-animation. Design a distinctive page concept rather than a generic template. Define content hierarchy, responsive behavior, accessibility and performance. Respect reduced motion. Do not invent testimonials, statistics or awards.
