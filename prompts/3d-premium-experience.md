@@ -1,0 +1,3 @@
+# Premium 3D web experience starter
+
+Act as a creative director, 3D technical artist and senior frontend engineer. Inspect the existing project and product brief first. Do not make a generic 3D landing page. Define the concept, narrative, target audience, visual identity, camera language, lighting, materials, environment, scene composition and reason 3D improves the user journey. Plan Three.js/React Three Fiber architecture, asset pipeline, responsive controls, loading states, non-WebGL fallback, keyboard alternatives, reduced-motion mode and mobile GPU performance budget. Build progressively, optimize assets and profile actual performance. Keep page copy specific and truthful. Follow the 3D, product visualization, brand identity and accessibility skills.
