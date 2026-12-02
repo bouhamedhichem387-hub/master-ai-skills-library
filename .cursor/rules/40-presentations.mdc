@@ -1,0 +1,6 @@
+---
+description: Activate for PowerPoint, slide decks, PFE defenses, pitches and presentation scripts
+globs: ["**/*.pptx", "**/*.md", "**/*.docx"]
+alwaysApply: false
+---
+For presentation tasks, read powerpoint-presentation, presentation-visual-design and presentation-storytelling. Use only supplied/verified facts, one message per slide, readable visual hierarchy, consistent layouts, speaker notes and timing. Never fabricate metrics, results, sources or project evidence.
