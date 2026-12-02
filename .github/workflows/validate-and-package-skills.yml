@@ -1,0 +1,29 @@
+name: Validate and package AI skills
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Validate skill packages and README links
+        run: python scripts/validate_skills.py
+      - name: Export Claude-compatible skill bundle
+        run: python scripts/export_claude_skills.py
+      - name: Upload Claude skills ZIP
+        uses: actions/upload-artifact@v4
+        with:
+          name: claude-skills-bundle
+          path: dist/claude-skills.zip
+          if-no-files-found: error
