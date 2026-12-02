@@ -1,0 +1,6 @@
+---
+description: Activate for native Android, Kotlin, Jetpack Compose and Android Studio work
+globs: ["**/*.kt", "**/*.kts", "**/AndroidManifest.xml"]
+alwaysApply: false
+---
+Read android-kotlin and android-visual-product-design; add motion-interaction-design and accessibility-performance when relevant. Inspect Gradle and SDK versions first. Use lifecycle-aware state, adaptive layouts, minimal permissions, accessibility semantics and reduced-motion alternatives. Do not claim builds or tests succeeded unless executed.
