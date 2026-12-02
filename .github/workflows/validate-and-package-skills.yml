@@ -19,11 +19,17 @@ jobs:
           python-version: "3.x"
       - name: Validate skill packages and README links
         run: python scripts/validate_skills.py
-      - name: Export Claude-compatible skill bundle
+      - name: Export Claude skills and plugin packages
         run: python scripts/export_claude_skills.py
-      - name: Upload Claude skills ZIP
+      - name: Upload Claude Skills ZIP
         uses: actions/upload-artifact@v4
         with:
           name: claude-skills-bundle
           path: dist/claude-skills.zip
+          if-no-files-found: error
+      - name: Upload Claude plugin ZIP
+        uses: actions/upload-artifact@v4
+        with:
+          name: claude-plugin-bundle
+          path: dist/master-ai-skills-plugin.zip
           if-no-files-found: error
